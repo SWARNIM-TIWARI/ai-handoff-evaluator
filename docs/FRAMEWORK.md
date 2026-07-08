@@ -45,47 +45,47 @@ This quadrant is entirely human territory. Tasks here require domain expertise, 
 
 The framework identifies twelve task properties that determine where on the Ambiguity-Accountability matrix a given task falls. These map directly to the competencies that remain irreplaceably human as AI capability grows.
 
-**System Architecture** — Requires holistic thinking about how components interact over time. Architectural decisions embed assumptions that shape future constraints. High ambiguity, high accountability.
+**System Architecture** = Requires holistic thinking about how components interact over time. Architectural decisions embed assumptions that shape future constraints. High ambiguity, high accountability.
 
-**Problem Framing** — The ability to define what the right problem actually is, before attempting to solve it. Arguably the highest leverage human skill in AI-assisted work.
+**Problem Framing** = The ability to define what the right problem actually is, before attempting to solve it. Arguably the highest leverage human skill in AI-assisted work.
 
-**Product Judgment** — Deciding what to build, for whom, and why. Involves taste, user empathy, and strategic intuition that AI cannot reliably replicate.
+**Product Judgment** = Deciding what to build, for whom, and why. Involves taste, user empathy, and strategic intuition that AI cannot reliably replicate.
 
-**Security and Reliability** — AI can surface vulnerabilities and run tests, but the judgment of what is acceptable risk in a given context requires human ownership.
+**Security and Reliability** = AI can surface vulnerabilities and run tests, but the judgment of what is acceptable risk in a given context requires human ownership.
 
-**Distributed Systems Thinking** — Reasoning about emergent behavior in complex, interconnected systems. The failure modes are often novel and context specific.
+**Distributed Systems Thinking** = Reasoning about emergent behavior in complex, interconnected systems. The failure modes are often novel and context specific.
 
-**Infrastructure** — Largely automatable at the execution level, but the design and evolution of infrastructure strategy requires human judgment.
+**Infrastructure** = Largely automatable at the execution level, but the design and evolution of infrastructure strategy requires human judgment.
 
-**Human Coordination** — Aligning people, managing conflict, building trust. Entirely human territory.
+**Human Coordination** = Aligning people, managing conflict, building trust. Entirely human territory.
 
-**Domain Expertise** — Deep, contextual knowledge that AI approximates but does not hold with the precision required for high stakes application.
+**Domain Expertise** = Deep, contextual knowledge that AI approximates but does not hold with the precision required for high stakes application.
 
-**Understanding Business Constraints** — Organizational politics, budget realities, legacy systems, and strategic priorities. AI has no access to this context without explicit provision.
+**Understanding Business Constraints** = Organizational politics, budget realities, legacy systems, and strategic priorities. AI has no access to this context without explicit provision.
 
-**Verifying Correctness** — Especially in novel domains, determining whether an AI output is *actually* right requires a human who understands the ground truth.
+**Verifying Correctness** = Especially in novel domains, determining whether an AI output is *actually* right requires a human who understands the ground truth.
 
-**Integrating Messy Real-World Requirements** — Real projects have conflicting requirements, unclear priorities, and incomplete information. Navigating this is a fundamentally human task.
+**Integrating Messy Real-World Requirements** = Real projects have conflicting requirements, unclear priorities, and incomplete information. Navigating this is a fundamentally human task.
 
-**Handling Ambiguity and Accountability** — The meta skill. Knowing when you are in uncertain territory and accepting responsibility for the outcome anyway.
+**Handling Ambiguity and Accountability** = The meta skill. Knowing when you are in uncertain territory and accepting responsibility for the outcome anyway.
 
 ---
 
 ## How to Use This Framework
 
-Given any project, task, or feature, apply the following three step process.
+Given any project, task or feature. Apply the following three step process.
 
-**Step 1 — Decompose.** Break the work into discrete components. Do not assess the project as a whole. AI readiness varies enormously within a single project.
+**Step 1 = Decompose.** Break the work into discrete components. Do not assess the project as a whole. AI readiness varies enormously within a single project.
 
-**Step 2 — Score.** For each component, rate it on Ambiguity (1–5) and Accountability (1–5) using the 12 dimensions as evidence. Components scoring below 2 on both axes are AI-ready. Components scoring above 3 on either axis require human involvement. Components scoring above 4 on both axes require human ownership.
+**Step 2 = Score.** For each component, rate it on Ambiguity (1–5) and Accountability (1–5) using the 12 dimensions as evidence. Components scoring below 2 on both axes are AI ready. Components scoring above 3 on either axis require human involvement. Components scoring above 4 on both axes require human ownership.
 
-**Step 3 — Design the Handoff.** For components in the middle zones, design an explicit handoff protocol — who reviews, what criteria must be met, and who signs off. The handoff itself is a product decision, not an afterthought.
+**Step 3 = Design the Handoff.** For components in the middle zones, design an explicit handoff protocol: who reviews, what criteria must be met and who signs off. The handoff itself is a product decision, not an afterthought.
 
 ---
 
 ## Why This Matters for AI Product Management
 
-The AI PM's core job is not to ship AI features. It is to design systems where humans and AI each do what they do best, and where the boundary between them is explicit, intentional, and well governed. Without a framework like this, teams default to one of two failure modes: over relying on AI in high accountability contexts, or under using AI due to fear and uncertainty.
+The AI PM's core job is not to ship AI features. It is to design systems where humans and AI each do what they do best, and where the boundary between them is explicit, intentional and well governed. Without a framework like this, teams default to one of two failure modes: over relying on AI in high accountability contexts or under using AI due to fear and uncertainty.
 
 This framework gives teams a shared language. That shared language is what makes good handoffs possible.
 
@@ -95,4 +95,4 @@ This framework gives teams a shared language. That shared language is what makes
 
 *Designed for human-AI collaborative product teams*
 
-*Swarnim Tiwari*
+*By Swarnim Tiwari*
