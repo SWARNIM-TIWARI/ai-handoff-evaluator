@@ -92,5 +92,7 @@ This framework gives teams a shared language. That shared language is what makes
 ---
 
 *The AI Handoff Framework*
+
 *Designed for human-AI collaborative product teams*
+
 *Swarnim Tiwari*
