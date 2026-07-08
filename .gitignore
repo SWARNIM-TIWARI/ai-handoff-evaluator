@@ -1,0 +1,36 @@
+# ─── Dependencies ────────────────────────────────────
+node_modules/
+
+# ─── Build output ────────────────────────────────────
+dist/
+dist-ssr/
+
+# ─── Environment variables ───────────────────────────
+# IMPORTANT: .env contains your real API key.
+# .env.example (the template with a placeholder) IS committed.
+# .env (your real key) is NOT.
+.env
+.env.local
+.env.*.local
+
+# ─── Vite cache ──────────────────────────────────────
+.vite/
+
+# ─── Editor files ────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── OS files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Logs ────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
