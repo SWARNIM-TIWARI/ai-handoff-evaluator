@@ -176,11 +176,11 @@ The `docs/` folder contains the full intellectual layer of this project:
 
 This project is designed to demonstrate three capabilities specifically relevant to AI PM roles:
 
-**Systems thinking** — The framework shows the ability to decompose a complex sociotechnical problem (human-AI collaboration) into a structured, repeatable model.
+**Systems thinking** = The framework shows the ability to decompose a complex sociotechnical problem (human-AI collaboration) into a structured, repeatable model.
 
-**Original argumentation** — The research paper develops a non obvious, defensible point of view on a real problem in the field.
+**Original argumentation** = The research paper develops a non obvious, defensible point of view on a real problem in the field.
 
-**Product execution** — The tool translates the thinking into something interactive and usable which's not just described, but built.
+**Product execution** = The tool translates the thinking into something interactive and usable which's not just described, but built.
 
 ---
 
